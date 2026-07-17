@@ -1,0 +1,29 @@
+{
+  "name": "finding-unknowns-skills",
+  "owner": {
+    "name": "Gordian",
+    "email": "gordianyuan@gmail.com"
+  },
+  "metadata": {
+    "description": "Skills for discovering and resolving hidden unknowns",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "finding-unknowns",
+      "description": "Eight skills for surfacing unknowns before, during, and after implementation",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/blindspot-pass",
+        "./skills/brainstorm-prototypes",
+        "./skills/interview-me",
+        "./skills/reference-hunt",
+        "./skills/implementation-plan",
+        "./skills/implementation-notes",
+        "./skills/pitch-packager",
+        "./skills/change-quiz"
+      ]
+    }
+  ]
+}
