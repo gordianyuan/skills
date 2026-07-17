@@ -1,0 +1,4 @@
+interface:
+  display_name: "评审说明打包"
+  short_description: "面向方案或变更评审，整理背景、决策、风险与可追溯的验证证据"
+  default_prompt: "使用 $pitch-packager 把当前方案或最终变更整理成可评审的说明。"

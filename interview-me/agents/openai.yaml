@@ -1,0 +1,4 @@
+interface:
+  display_name: "逐问访谈"
+  short_description: "逐个追问会改变架构、数据模型、用户流程、风险边界与不可逆路径的歧义"
+  default_prompt: "使用 $interview-me 一次问我一个高价值问题来澄清这个方案。"

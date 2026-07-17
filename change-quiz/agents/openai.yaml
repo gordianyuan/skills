@@ -1,0 +1,4 @@
+interface:
+  display_name: "变更理解测验"
+  short_description: "讲解最终变更并通过逐题测验验证合并前对行为、取舍与风险的真实理解"
+  default_prompt: "使用 $change-quiz 讲解这次改动并测试我是否真的理解。"

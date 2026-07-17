@@ -1,0 +1,4 @@
+interface:
+  display_name: "盲点扫描"
+  short_description: "在开始实际工作之前系统识别未知未知、高代价假设、隐藏约束与关键问题"
+  default_prompt: "使用 $blindspot-pass 扫描这个任务中我尚未意识到的关键盲点。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "实施偏差记录"
+  short_description: "仅按用户明确要求记录实施偏差、边界情况、决策、验证结果与待办事项"
+  default_prompt: "使用 $implementation-notes 在实施期间持续记录发现、偏差和验证结果。"

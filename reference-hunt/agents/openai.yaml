@@ -1,0 +1,4 @@
+interface:
+  display_name: "参考实现搜寻"
+  short_description: "寻找可运行的源码参考，并提取能够跨技术栈迁移的行为语义与边界条件"
+  default_prompt: "使用 $reference-hunt 为这个需求寻找最有价值的参考实现。"

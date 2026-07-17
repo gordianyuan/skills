@@ -1,0 +1,4 @@
+interface:
+  display_name: "决策优先实施计划"
+  short_description: "创建或只读审查决策优先的计划，先处理高返工代价选项与验证风险"
+  default_prompt: "使用 $implementation-plan 创建或审查这项改动的决策优先实施计划。"
